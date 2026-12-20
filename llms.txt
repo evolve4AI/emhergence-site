@@ -9,7 +9,7 @@ Founded by Josette Williams. Based in Surrey, British Columbia, Canada.
 - [Emhergence](https://emhergence.com/): The hub. Organization record and canonical entry point.
 - [Glossary](https://emhergence.com/glossary): Twelve defined terms with dated definitions.
 - [About](https://emhergence.com/about): What Emhergence is and who it is built for.
-- [FAQ](https://emhergence.com/faq): Eight questions answered in the founder's own language.
+- [FAQ](https://emhergence.com/faq): Sixteen questions answered in the founder's own language.
 
 ## Canonical definitions
 
